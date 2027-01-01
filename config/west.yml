@@ -17,6 +17,9 @@ manifest:
     - name: zmk-feature-non-lipo-battery-management
       remote: sekigon-gonnoc
       revision: main
+    - name: zmk-feature-cdc-acm-bootloader-trigger
+      remote: sekigon-gonnoc
+      revision: main
     - name: prospector-zmk-module
       remote: prospector
       revision: v2.2.3
