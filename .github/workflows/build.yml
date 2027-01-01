@@ -1,6 +1,19 @@
-name: Build ZMK firmware
-on: [push, pull_request, workflow_dispatch]
+name: Build ZMK Firmware
+
+on:
+  push:
+    branches:
+      - "**"
+    paths:
+      - ".github/workflows/build.yml"
+      - ".github/workflows/release.yml"
+      - "boards/**"
+      - "config/**"
+      - "build.yaml"
+      - "zephyr/**"
+  pull_request:
+  workflow_dispatch:
 
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.2
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
