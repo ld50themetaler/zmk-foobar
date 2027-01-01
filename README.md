@@ -9,7 +9,7 @@
 - **ディープスリープ**: 15分無操作で移行
 - **ZMK Studio対応**（セントラル側のみ）: キーマップをGUIで編集可能
 - **1200bps CDC ACMブートローダトリガー**: 左右とも、シリアルポートを1200bpsで開くとブートローダへ自動遷移
-- **単三電池（非LiPo）残量管理**: sekigon-gonnoc氏のモジュールで電圧から残量を推定し、右手側の残量も左手経由で通知
+- **コイン電池（非LiPo）残量管理**: sekigon-gonnoc氏のモジュールで電圧から残量を推定し、右手側の残量も左手経由で通知
 - **Prospector対応**: ステータスアドバタイズメントでレイヤー・電池残量などを外部表示
 - **Dvorak配列**ベースのキーマップ（Mod-Tap / Layer-Tap多用、QMK風の tap-preferred 設定）
 
@@ -49,7 +49,7 @@
 ├── boards/shields/the_foobar_keyboard/
 │   ├── Kconfig.shield / Kconfig.defconfig
 │   ├── layouts.dtsi                       # 物理レイアウト定義（ZMK Studio表示用）
-│   ├── the_foobar_keyboard.dtsi           # 単三電池監視・ブートローダトリガー定義
+│   ├── the_foobar_keyboard.dtsi           # コイン電池監視・ブートローダトリガー定義
 │   ├── the_foobar_keyboard.zmk.yml        # ZMK Studioメタデータ
 │   ├── the_foobar_keyboard.keymap         # シールド側キーマップ（configをinclude）
 │   ├── the_foobar_keyboard_left.overlay   # 左手側ハードウェア定義
@@ -57,7 +57,7 @@
 │   ├── the_foobar_keyboard_right.overlay  # 右手側ハードウェア定義
 │   └── the_foobar_keyboard_right.conf     # 右手側設定（ペリフェラル）
 ├── config/
-│   ├── west.yml                           # 外部モジュール管理（ZMK main、BLE Micro Pro、単三電池、1200bpsトリガー、Prospector v2.2.3）
+│   ├── west.yml                           # 外部モジュール管理（ZMK main、BLE Micro Pro、コイン電池、1200bpsトリガー、Prospector v2.2.3）
 │   ├── keymap.keymap                      # キーマップ定義（正本）
 │   ├── the_foobar_keyboard.conf           # 共通設定（スリープ・電池・1200bpsトリガー）
 │   └── info.json                          # Keymap Editor用レイアウト定義
