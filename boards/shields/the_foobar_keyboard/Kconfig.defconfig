@@ -1,6 +1,9 @@
 
 if SHIELD_THE_FOOBAR_KEYBOARD_LEFT || SHIELD_THE_FOOBAR_KEYBOARD_RIGHT
 
+    config ZMK_BOARD_COMPAT
+        default y
+
     config ZMK_KEYBOARD_NAME
         default "foobar"
 
