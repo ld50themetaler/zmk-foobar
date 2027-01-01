@@ -9,17 +9,17 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: 603bc3c75759ae59ead26d7e772f91157833a2e8
       import: app/west.yml
     - name: zmk-component-ble-micro-pro
       remote: sekigon-gonnoc
-      revision: main
+      revision: d394a2b7ea86e029bde1b664779c97473bbec351
     - name: zmk-feature-non-lipo-battery-management
       remote: sekigon-gonnoc
-      revision: main
+      revision: 43fa56fb7d1e065393e926b6caa0ea02cb86eca7
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
-      revision: main
+      revision: 37ca1ef9e42d62040387590542585da033d12571
     - name: prospector-zmk-module
       remote: prospector
       revision: v2.2.3
